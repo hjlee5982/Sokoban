@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: c2ab50ed26c5bc74ca9a1ca5cda8f212
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7100852976472118767
+    second: Tile16__ArmyBlock02_0
+  - first:
+      213: -3908496770038851158
+    second: Tile16__ArmyBlock02_1
+  - first:
+      213: -2889801350594081183
+    second: Tile16__ArmyBlock02_2
+  - first:
+      213: -5109163769777411987
+    second: Tile16__ArmyBlock02_3
+  - first:
+      213: 7314018267845063169
+    second: Tile16__ArmyBlock02_4
+  - first:
+      213: 6110268467571014926
+    second: Tile16__ArmyBlock02_5
+  - first:
+      213: -944856527847273322
+    second: Tile16__ArmyBlock02_6
+  - first:
+      213: -6657407119651502413
+    second: Tile16__ArmyBlock02_7
+  - first:
+      213: -3312353941309004497
+    second: Tile16__ArmyBlock02_8
+  - first:
+      213: 3715521564670189925
+    second: Tile16__ArmyBlock02_9
+  - first:
+      213: -9032644723014330470
+    second: Tile16__ArmyBlock02_10
+  - first:
+      213: -6695039190335398807
+    second: Tile16__ArmyBlock02_11
+  - first:
+      213: -7233785578707631750
+    second: Tile16__ArmyBlock02_12
+  - first:
+      213: -4950086618159475650
+    second: Tile16__ArmyBlock02_13
+  - first:
+      213: -6508427072349639386
+    second: Tile16__ArmyBlock02_14
+  - first:
+      213: -4359497280469177283
+    second: Tile16__ArmyBlock02_15
+  - first:
+      213: 8658120628602738356
+    second: Tile16__ArmyBlock02_16
+  - first:
+      213: 3082611341842333470
+    second: Tile16__ArmyBlock02_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe555e0092c4b8260800000000000000
+      internalID: 7100852976472118767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9921055ea32c9c0800000000000000
+      internalID: -3908496770038851158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e45628bfc55e7d0800000000000000
+      internalID: -2889801350594081183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d682f13fe9a9819b0800000000000000
+      internalID: -5109163769777411987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1027f9ffcdc908560800000000000000
+      internalID: 7314018267845063169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 9
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d37d33cc80cc450800000000000000
+      internalID: 6110268467571014926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_6
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c44f57ef133e2f0800000000000000
+      internalID: -944856527847273322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 13
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b604044f732c93a0800000000000000
+      internalID: -6657407119651502413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_8
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 38
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2569e5d3a72802d0800000000000000
+      internalID: -3312353941309004497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_9
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 16
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56168796d2f209330800000000000000
+      internalID: 3715521564670189925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_10
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 35
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a979c6e3b7995a280800000000000000
+      internalID: -9032644723014330470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_11
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 29
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c5db604517613a0800000000000000
+      internalID: -6695039190335398807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_12
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c9c7a75e6c9b90800000000000000
+      internalID: -7233785578707631750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_13
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 19
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34903d8272cd4bb0800000000000000
+      internalID: -4950086618159475650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 21
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d60129f0c6da5a0800000000000000
+      internalID: -6508427072349639386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_15
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c6a5e2254ff73c0800000000000000
+      internalID: -4359497280469177283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_16
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6195ac6d2d72870800000000000000
+      internalID: 8658120628602738356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile16__ArmyBlock02_17
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f3a1bdea2a7ca20800000000000000
+      internalID: 3082611341842333470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile16__ArmyBlock02_0: 7100852976472118767
+      Tile16__ArmyBlock02_1: -3908496770038851158
+      Tile16__ArmyBlock02_10: -9032644723014330470
+      Tile16__ArmyBlock02_11: -6695039190335398807
+      Tile16__ArmyBlock02_12: -7233785578707631750
+      Tile16__ArmyBlock02_13: -4950086618159475650
+      Tile16__ArmyBlock02_14: -6508427072349639386
+      Tile16__ArmyBlock02_15: -4359497280469177283
+      Tile16__ArmyBlock02_16: 8658120628602738356
+      Tile16__ArmyBlock02_17: 3082611341842333470
+      Tile16__ArmyBlock02_2: -2889801350594081183
+      Tile16__ArmyBlock02_3: -5109163769777411987
+      Tile16__ArmyBlock02_4: 7314018267845063169
+      Tile16__ArmyBlock02_5: 6110268467571014926
+      Tile16__ArmyBlock02_6: -944856527847273322
+      Tile16__ArmyBlock02_7: -6657407119651502413
+      Tile16__ArmyBlock02_8: -3312353941309004497
+      Tile16__ArmyBlock02_9: 3715521564670189925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

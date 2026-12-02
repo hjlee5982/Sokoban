@@ -1,0 +1,53 @@
+# Unity가 자동으로 만드는 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# 에디터/IDE
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 자동 생성 파일
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Addressables 빌드 결과
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa*
+/ServerData/
+
+# 로컬 MCP 연결 설정 (이 컴퓨터의 경로가 들어 있음)
+/.mcp.json
+
+# Claude Code 로컬 설정
+/.claude/settings.local.json
+
+# Unity 자동 복구용 백업 씬
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta

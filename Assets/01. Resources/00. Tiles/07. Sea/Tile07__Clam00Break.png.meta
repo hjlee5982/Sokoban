@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: ed306fd350f0a794ca0244a9c30b3bba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7181634830004385480
+    second: Tile07__Clam00Break_0
+  - first:
+      213: 3447689961781096970
+    second: Tile07__Clam00Break_1
+  - first:
+      213: 3860199634440743550
+    second: Tile07__Clam00Break_2
+  - first:
+      213: -3916955497851778955
+    second: Tile07__Clam00Break_3
+  - first:
+      213: 4359103538348130469
+    second: Tile07__Clam00Break_4
+  - first:
+      213: 1320038993442214472
+    second: Tile07__Clam00Break_5
+  - first:
+      213: 3145137952386571909
+    second: Tile07__Clam00Break_6
+  - first:
+      213: 3845243789618709261
+    second: Tile07__Clam00Break_7
+  - first:
+      213: -7826544450919704754
+    second: Tile07__Clam00Break_8
+  - first:
+      213: -8167007633035910138
+    second: Tile07__Clam00Break_9
+  - first:
+      213: -1128380230947184785
+    second: Tile07__Clam00Break_10
+  - first:
+      213: -3229396913955899032
+    second: Tile07__Clam00Break_11
+  - first:
+      213: -1938308269572986639
+    second: Tile07__Clam00Break_12
+  - first:
+      213: -2809189718607725821
+    second: Tile07__Clam00Break_13
+  - first:
+      213: 6274774007851811337
+    second: Tile07__Clam00Break_14
+  - first:
+      213: -6740767911120757604
+    second: Tile07__Clam00Break_15
+  - first:
+      213: -3935628020149958640
+    second: Tile07__Clam00Break_16
+  - first:
+      213: 4607684983919557083
+    second: Tile07__Clam00Break_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6fbf4f3da4aa360800000000000000
+      internalID: 7181634830004385480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0274abe0c7a8df20800000000000000
+      internalID: 3447689961781096970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aeee48d1f229530800000000000000
+      internalID: 3860199634440743550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 3
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57808854abd24a9c0800000000000000
+      internalID: -3916955497851778955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a083669295ae7c30800000000000000
+      internalID: 4359103538348130469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 10
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84299cd7878b15210800000000000000
+      internalID: 1320038993442214472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ed995dd46c5ab20800000000000000
+      internalID: 3145137952386571909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 14
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03000b8adc0d5530800000000000000
+      internalID: 3845243789618709261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_8
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 39
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e475028e947826390800000000000000
+      internalID: -7826544450919704754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 17
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604adf214d5f8ae80800000000000000
+      internalID: -8167007633035910138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 36
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fd1da88203750f0800000000000000
+      internalID: -1128380230947184785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 30
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8697ae8ed90ee23d0800000000000000
+      internalID: -3229396913955899032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 12
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f866eef5eeb915e0800000000000000
+      internalID: -1938308269572986639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 20
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bf4bba5d0c309d0800000000000000
+      internalID: -2809189718607725821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_14
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 22
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9028cd707b9741750800000000000000
+      internalID: 6274774007851811337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_15
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 3
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c9b488c4bf372a0800000000000000
+      internalID: -6740767911120757604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 9
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01843e2ea27d169c0800000000000000
+      internalID: -3935628020149958640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__Clam00Break_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 13
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd93d6f8419c1ff30800000000000000
+      internalID: 4607684983919557083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile07__Clam00Break_0: 7181634830004385480
+      Tile07__Clam00Break_1: 3447689961781096970
+      Tile07__Clam00Break_10: -1128380230947184785
+      Tile07__Clam00Break_11: -3229396913955899032
+      Tile07__Clam00Break_12: -1938308269572986639
+      Tile07__Clam00Break_13: -2809189718607725821
+      Tile07__Clam00Break_14: 6274774007851811337
+      Tile07__Clam00Break_15: -6740767911120757604
+      Tile07__Clam00Break_16: -3935628020149958640
+      Tile07__Clam00Break_17: 4607684983919557083
+      Tile07__Clam00Break_2: 3860199634440743550
+      Tile07__Clam00Break_3: -3916955497851778955
+      Tile07__Clam00Break_4: 4359103538348130469
+      Tile07__Clam00Break_5: 1320038993442214472
+      Tile07__Clam00Break_6: 3145137952386571909
+      Tile07__Clam00Break_7: 3845243789618709261
+      Tile07__Clam00Break_8: -7826544450919704754
+      Tile07__Clam00Break_9: -8167007633035910138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

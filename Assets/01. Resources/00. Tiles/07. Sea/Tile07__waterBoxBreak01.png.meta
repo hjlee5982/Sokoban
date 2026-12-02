@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: c98808dd9aaf5aa4f8bbe1bed596418e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6770421753403147482
+    second: Tile07__waterBoxBreak01_0
+  - first:
+      213: 1862079954873850486
+    second: Tile07__waterBoxBreak01_1
+  - first:
+      213: -5633865803591213138
+    second: Tile07__waterBoxBreak01_2
+  - first:
+      213: 7216986357393582104
+    second: Tile07__waterBoxBreak01_3
+  - first:
+      213: -926789736651271771
+    second: Tile07__waterBoxBreak01_4
+  - first:
+      213: -4428830331098871831
+    second: Tile07__waterBoxBreak01_5
+  - first:
+      213: 63492775598093016
+    second: Tile07__waterBoxBreak01_6
+  - first:
+      213: -5476984933015231781
+    second: Tile07__waterBoxBreak01_7
+  - first:
+      213: -6643390610054344014
+    second: Tile07__waterBoxBreak01_8
+  - first:
+      213: -3551870410954214360
+    second: Tile07__waterBoxBreak01_9
+  - first:
+      213: 2866176198767211858
+    second: Tile07__waterBoxBreak01_10
+  - first:
+      213: 4104145175743124865
+    second: Tile07__waterBoxBreak01_11
+  - first:
+      213: -8059099468149417084
+    second: Tile07__waterBoxBreak01_12
+  - first:
+      213: -1009007499462551800
+    second: Tile07__waterBoxBreak01_13
+  - first:
+      213: 1031270591079725606
+    second: Tile07__waterBoxBreak01_14
+  - first:
+      213: 6544452567087140133
+    second: Tile07__waterBoxBreak01_15
+  - first:
+      213: 8960700077201852537
+    second: Tile07__waterBoxBreak01_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bf3d85941aa02a0800000000000000
+      internalID: -6770421753403147482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a91ad6adf67d910800000000000000
+      internalID: 1862079954873850486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf99b0b6ec70d1b0800000000000000
+      internalID: -5633865803591213138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 0
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818e845dad2e72460800000000000000
+      internalID: 7216986357393582104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 42
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a15c6515a16323f0800000000000000
+      internalID: -926789736651271771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e740606742a982c0800000000000000
+      internalID: -4428830331098871831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_6
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 42
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2f35fc75291e000800000000000000
+      internalID: 63492775598093016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2e573c837ddf3b0800000000000000
+      internalID: -5476984933015231781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_8
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 23
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b29b87307fedc3a0800000000000000
+      internalID: -6643390610054344014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 33
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8247ada0ea835bec0800000000000000
+      internalID: -3551870410954214360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 26
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255f23f2114b6c720800000000000000
+      internalID: 2866176198767211858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_11
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 2
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1855dcaea4ad4f830800000000000000
+      internalID: 4104145175743124865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 27
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b1a6f8bb3582090800000000000000
+      internalID: -8059099468149417084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_13
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 2
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80754d276094ff1f0800000000000000
+      internalID: -1009007499462551800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_14
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 14
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a3d90832fcf4e00800000000000000
+      internalID: 1031270591079725606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_15
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 18
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d4f9e8fe092da50800000000000000
+      internalID: 6544452567087140133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__waterBoxBreak01_16
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 4
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9788e609e3dca5c70800000000000000
+      internalID: 8960700077201852537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile07__waterBoxBreak01_0: -6770421753403147482
+      Tile07__waterBoxBreak01_1: 1862079954873850486
+      Tile07__waterBoxBreak01_10: 2866176198767211858
+      Tile07__waterBoxBreak01_11: 4104145175743124865
+      Tile07__waterBoxBreak01_12: -8059099468149417084
+      Tile07__waterBoxBreak01_13: -1009007499462551800
+      Tile07__waterBoxBreak01_14: 1031270591079725606
+      Tile07__waterBoxBreak01_15: 6544452567087140133
+      Tile07__waterBoxBreak01_16: 8960700077201852537
+      Tile07__waterBoxBreak01_2: -5633865803591213138
+      Tile07__waterBoxBreak01_3: 7216986357393582104
+      Tile07__waterBoxBreak01_4: -926789736651271771
+      Tile07__waterBoxBreak01_5: -4428830331098871831
+      Tile07__waterBoxBreak01_6: 63492775598093016
+      Tile07__waterBoxBreak01_7: -5476984933015231781
+      Tile07__waterBoxBreak01_8: -6643390610054344014
+      Tile07__waterBoxBreak01_9: -3551870410954214360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: e889efc4be6510f458483be804b15bbe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7919951487774087250
+    second: Tile03__PaperBox00_0
+  - first:
+      213: 1309039456422618834
+    second: Tile03__PaperBox00_1
+  - first:
+      213: 8192736138488252565
+    second: Tile03__PaperBox00_2
+  - first:
+      213: 4412794004184352855
+    second: Tile03__PaperBox00_3
+  - first:
+      213: -6354228277770225018
+    second: Tile03__PaperBox00_4
+  - first:
+      213: 6181024909025674408
+    second: Tile03__PaperBox00_5
+  - first:
+      213: -5542878683385120446
+    second: Tile03__PaperBox00_6
+  - first:
+      213: 510236499018105408
+    second: Tile03__PaperBox00_7
+  - first:
+      213: -6574915390678302699
+    second: Tile03__PaperBox00_8
+  - first:
+      213: -1221907045510534496
+    second: Tile03__PaperBox00_9
+  - first:
+      213: 166654148802857425
+    second: Tile03__PaperBox00_10
+  - first:
+      213: 1022697319496576206
+    second: Tile03__PaperBox00_11
+  - first:
+      213: -399049611505165315
+    second: Tile03__PaperBox00_12
+  - first:
+      213: 5430746594266651311
+    second: Tile03__PaperBox00_13
+  - first:
+      213: 1551705977343889472
+    second: Tile03__PaperBox00_14
+  - first:
+      213: -101462280852554457
+    second: Tile03__PaperBox00_15
+  - first:
+      213: -7704488657030328007
+    second: Tile03__PaperBox00_16
+  - first:
+      213: 8482306581039383316
+    second: Tile03__PaperBox00_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258d91b9ae159ed60800000000000000
+      internalID: 7919951487774087250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d66a053374aa2210800000000000000
+      internalID: 1309039456422618834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59809196c1272b170800000000000000
+      internalID: 8192736138488252565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 2
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758c16e44c46d3d30800000000000000
+      internalID: 4412794004184352855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a73c92c0f31d7a0800000000000000
+      internalID: -6354228277770225018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 9
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a40152086967c550800000000000000
+      internalID: 6181024909025674408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249beb3743db313b0800000000000000
+      internalID: -5542878683385120446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 13
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042c96b7469b41700800000000000000
+      internalID: 510236499018105408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_8
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 38
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5100f5e994531c4a0800000000000000
+      internalID: -6574915390678302699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 16
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa2ccb140aea0fe0800000000000000
+      internalID: -1221907045510534496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 35
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d94dbbb013105200800000000000000
+      internalID: 166654148802857425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 29
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc66592bc9513e00800000000000000
+      internalID: 1022697319496576206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb1a7a1e7a467af0800000000000000
+      internalID: -399049611505165315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 19
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa1d601143ed5b40800000000000000
+      internalID: 5430746594266651311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_14
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 21
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040de677d54c88510800000000000000
+      internalID: 1551705977343889472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_15
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 2
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72dbea7d798879ef0800000000000000
+      internalID: -101462280852554457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9315ea5f268241590800000000000000
+      internalID: -7704488657030328007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile03__PaperBox00_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4138fcee4e437b570800000000000000
+      internalID: 8482306581039383316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile03__PaperBox00_0: 7919951487774087250
+      Tile03__PaperBox00_1: 1309039456422618834
+      Tile03__PaperBox00_10: 166654148802857425
+      Tile03__PaperBox00_11: 1022697319496576206
+      Tile03__PaperBox00_12: -399049611505165315
+      Tile03__PaperBox00_13: 5430746594266651311
+      Tile03__PaperBox00_14: 1551705977343889472
+      Tile03__PaperBox00_15: -101462280852554457
+      Tile03__PaperBox00_16: -7704488657030328007
+      Tile03__PaperBox00_17: 8482306581039383316
+      Tile03__PaperBox00_2: 8192736138488252565
+      Tile03__PaperBox00_3: 4412794004184352855
+      Tile03__PaperBox00_4: -6354228277770225018
+      Tile03__PaperBox00_5: 6181024909025674408
+      Tile03__PaperBox00_6: -5542878683385120446
+      Tile03__PaperBox00_7: 510236499018105408
+      Tile03__PaperBox00_8: -6574915390678302699
+      Tile03__PaperBox00_9: -1221907045510534496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

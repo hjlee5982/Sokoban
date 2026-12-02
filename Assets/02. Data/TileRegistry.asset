@@ -1,0 +1,2951 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 498e8c0dbf22e8f46b4958df2c9c70f2, type: 3}
+  m_Name: TileRegistry
+  m_EditorClassIdentifier: Assembly-CSharp::TileRegistry
+  entries:
+  - id: 1
+    address: Village/Tile00__BoxGray.png
+    guid: 074749f42334a1e4c9e7752509906a61
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 2
+    address: Village/Tile00__BoxOrange.png
+    guid: e3b2aca6c32fa764c804fa5dab18db11
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 3
+    address: Village/Tile00__BoxRed.png
+    guid: 8ff4392c407774145b8ffd7fe4204f9d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 4
+    address: Village/Tile00__Cross00.png
+    guid: 26c549c87b45dd94f87cc3e11a541912
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 5
+    address: Village/Tile00__Cross01.png
+    guid: 262c91829f2206348a9479a5a9448d7c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 6
+    address: Village/Tile00__Cross02.png
+    guid: 0de23c863fd541241bb3fac70bdb64f4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 7
+    address: Village/Tile00__Cross03.png
+    guid: d968466060ef7cb429aa06fc214c14db
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 8
+    address: Village/Tile00__Fountain00.png
+    guid: 02d69c1497c071844a6840318357f746
+    removed: 0
+    blockEdited: 1
+    blockCells:
+    - {x: -1, y: 0}
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: -1, y: 1}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+  - id: 9
+    address: Village/Tile00__Grass00.png
+    guid: 90c32d4193f0feb4483b478d834889d3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 10
+    address: Village/Tile00__Grass01.png
+    guid: 393cf86da8172d644b0ae0e5674c97a1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 11
+    address: Village/Tile00__Herb00.png
+    guid: 586168618b58eb2488e658ef81ba904f
+    removed: 0
+    blockEdited: 1
+    blockCells:
+    - {x: 0, y: 0}
+  - id: 12
+    address: Village/Tile00__HouseBlue.png
+    guid: 122654fd5ae01564d8f894df24a6782c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 13
+    address: Village/Tile00__HouseRed.png
+    guid: 9b6c6a3e26b452546a4c99659edc16a5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 14
+    address: Village/Tile00__HouseYellow.png
+    guid: 2ca4e80bf72d9fb4e96bc4af7d6243cf
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 15
+    address: Village/Tile00__Road00.png
+    guid: cb74cefe36dfd26498e00772998d04e7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 16
+    address: Village/Tile00__Road01.png
+    guid: 4b3eec94f3c05464d9f667ff10a8ea5d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 17
+    address: Village/Tile00__Road02.png
+    guid: 31d8e006721e2a043af6ee1f27a06da2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 18
+    address: Village/Tile00__Road03.png
+    guid: 7e7d5415ad358754eb0fd9a13f9ae139
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 19
+    address: Village/Tile00__Road04.png
+    guid: 6cceea22c94046f4b92a74f9b6a4d0cd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 20
+    address: Village/Tile00__Road05.png
+    guid: 1e71055d4db7be5498a8343d4455d74f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 21
+    address: Village/Tile00__Tree00.png
+    guid: b7c630dd3e8e3ab46ad2ca3dfc4a384f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 22
+    address: Village/Tile00__Windmill.png
+    guid: 7f8c4ff3d998f14489604754a0883228
+    removed: 0
+    blockEdited: 1
+    blockCells:
+    - {x: -1, y: 0}
+    - {x: 0, y: 0}
+    - {x: 1, y: 0}
+    - {x: -1, y: 1}
+    - {x: 0, y: 1}
+    - {x: 1, y: 1}
+  - id: 23
+    address: Desert/Tile01__Brick00.png
+    guid: 7450312e886f7de44b5e306b16809195
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 24
+    address: Desert/Tile01__Brick01.png
+    guid: 6a0a65fb9281c38429dbcddd8734bc41
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 25
+    address: Desert/Tile01__Cactus00.png
+    guid: 37d7c6726fd2eec478ad807382271bd7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 26
+    address: Desert/Tile01__Cactus01.png
+    guid: 6f6d875f78c36d44ab41f9d92ad31b1b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 27
+    address: Desert/Tile01__Cactus02.png
+    guid: b93557e3baf32eb4ebc8cca8ed581486
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 28
+    address: Desert/Tile01__Cactus03.png
+    guid: 18478fdc7e766804cbab16ebad4b85ef
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 29
+    address: Desert/Tile01__Oasis00.png
+    guid: f5123661b96dfc449a84b70d7a33a2a0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 30
+    address: Desert/Tile01__Road00.png
+    guid: 8f06f8b8e1d1c3c4494553c5e7662f1d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 31
+    address: Desert/Tile01__Road01.png
+    guid: f351159df6190e24eab9718fdf404df1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 32
+    address: Desert/Tile01__Road02.png
+    guid: 51f56c2e43d53fe40864af60f8b7cf65
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 33
+    address: Desert/Tile01__Road03.png
+    guid: 9531d605a3dae084ea8f5a6912cb3163
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 34
+    address: Desert/Tile01__Road04.png
+    guid: 29cc02e7821ecd54aa594521a7c5cf7f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 35
+    address: Desert/Tile01__Road05.png
+    guid: 4982fa184716070489a9b8e6a5dc9751
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 36
+    address: Desert/Tile01__Road06.png
+    guid: 2edac4cb7b7bc884fa9c9ef8dded0813
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 37
+    address: Desert/Tile01__Road07.png
+    guid: 03619bcb22a83c042b6395ac04227830
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 38
+    address: Desert/Tile01__Road08.png
+    guid: e527d5618260c534c95177c1b9d9c017
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 39
+    address: Desert/Tile01__Road09.png
+    guid: 56ad7f6fad3d6e243bf2055aa815c991
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 40
+    address: Desert/Tile01__Road10.png
+    guid: f8d005b9ef0ae2f4688f82096a117f01
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 41
+    address: Desert/Tile01__Road11.png
+    guid: 5106991f3e98d5c4280baf567e2bd9b3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 42
+    address: Desert/Tile01__Rock00.png
+    guid: 25f985d3b118c974f8a47a4a2deefc20
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 43
+    address: Desert/Tile01__Sand00.png
+    guid: 70c22e2087d9d2145a509265573793b7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 44
+    address: Desert/Tile01__Sand01.png
+    guid: 8705fe8fcea315546a13772a58d1909f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 45
+    address: Desert/Tile01__Sand02.png
+    guid: a78c83be3c5f10e4fab8b15c21ab873e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 46
+    address: Desert/Tile01__Sand03.png
+    guid: b1cd74675bb42ce41a60dc439b51557a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 47
+    address: Desert/Tile01__Structure00.png
+    guid: cbb2b288d5b0dc948bb6592c463de6a5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 48
+    address: Desert/Tile01__Structure01.png
+    guid: 545a8344697384b4bb49ca22fb953b4b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 49
+    address: Desert/Tile01__Structure02.png
+    guid: 8abec062a53721748a0b56d9bed1de58
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 50
+    address: Desert/Tile01__Structure03.png
+    guid: b88fbb382119d8a48902b5411ac19de4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 51
+    address: Desert/Tile01__TentBlue.png
+    guid: a391dc8b3db317c488f93137e4510886
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 52
+    address: Desert/Tile01__TentOrange.png
+    guid: b1ad7cca2db7a474a9888a64718619a9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 53
+    address: Desert/Tile01__TentRed.png
+    guid: a4d85fea6ec392b47b1aa20606bc357b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 54
+    address: Desert/Tile01__Tree00.png
+    guid: 3c4406e68ca036645b8650d1cb38a984
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 55
+    address: Desert/Tile01__Tree01.png
+    guid: f1ae6db13a30f434aa041719bef697a4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 56
+    address: Desert/Tile01__VendingMachine00.png
+    guid: 4cebdad71bdb6964b8663f42cd06647b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 57
+    address: Desert/Tile01__VendingMachine01.png
+    guid: 3f3887bb4afe3ea4c8c477637e5eba86
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 58
+    address: Desert/Tile01__VendingMachine02.png
+    guid: 46fae6ba24b6fe147bdf667307f8d95f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 59
+    address: Ice/Tile02__Bucket00.png
+    guid: bb2db76db8716664ba6e1f6efbd09b93
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 60
+    address: Ice/Tile02__Bucket01.png
+    guid: 9a78c6a539ff8754a85b5ffd940506c2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 61
+    address: Ice/Tile02__Bucket02.png
+    guid: 70f899187ae6a6f498cd7d52b5e93bb4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 62
+    address: Ice/Tile02__Bucket03.png
+    guid: e3776be2a641f47499feb1028fb2ab91
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 63
+    address: Ice/Tile02__Cabin00.png
+    guid: e8ea2ce166e6e804cbe2a58ffcdf5cd0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 64
+    address: Ice/Tile02__Cabin00_c.png
+    guid: f89a333cd26687c46a726b3ca24ba562
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 65
+    address: Ice/Tile02__Ice00.png
+    guid: e3af9e66509735d4bbde45e0d889ec3b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 66
+    address: Ice/Tile02__Ice01.png
+    guid: 581942c783f24f74c8cde18b02f3baaa
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 67
+    address: Ice/Tile02__IceBlock00.png
+    guid: 9a511ac77a6a0ec48ae3bedf28e2ce1d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 68
+    address: Ice/Tile02__IceBlock01.png
+    guid: eb2e8a1b9746ed94eb4e3b2ac29ea9c0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 69
+    address: Ice/Tile02__IceBlock02.png
+    guid: 44caf27a23d1c5f4aa5259a8e2a82127
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 70
+    address: Ice/Tile02__IceBlock03.png
+    guid: e3513849d7d2cbd4e9594db3fc9a372f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 71
+    address: Ice/Tile02__IceHouse00.png
+    guid: b1417645f525c7f458f1f481fd6af253
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 72
+    address: Ice/Tile02__Icewater00.png
+    guid: 0f8c3f3fe9caa3a41803a5e188625e93
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 73
+    address: Ice/Tile02__Icewater01.png
+    guid: bff4fcac914a2d144a0bd7794da39626
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 74
+    address: Ice/Tile02__Icewater02.png
+    guid: 1111d30dd40c72e41b2ca5752323c560
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 75
+    address: Ice/Tile02__Icewater03.png
+    guid: d4a776cd9a902da4b9166a6d8d3c188a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 76
+    address: Ice/Tile02__Icewater04.png
+    guid: 5b37dd5bcec2edf4ab29de20f1fe7cda
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 77
+    address: Ice/Tile02__Icewater05.png
+    guid: 05e7929956132d545946cfe24ccafa77
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 78
+    address: Ice/Tile02__Icewater06.png
+    guid: 95ad2add902f15d4eb2e06295cbfbb6c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 79
+    address: Ice/Tile02__Icewater07.png
+    guid: f31fd2ac2b4609949b0349324d381284
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 80
+    address: Ice/Tile02__Icewater08.png
+    guid: 8c2c59d18449a5d42a6216e2f8028cd4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 81
+    address: Ice/Tile02__Icewater09.png
+    guid: c1c574f0e929c5f4b994ce058489b688
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 82
+    address: Ice/Tile02__Icewater10.png
+    guid: 4e5aee63af40b7f4782a808ca5545d39
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 83
+    address: Ice/Tile02__Igloo%20.png
+    guid: 5c3739a775eebc744ba7501937f440e4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 84
+    address: Ice/Tile02__Snowman00.png
+    guid: ca4baad26d8c52d4aba9ff82f435647f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 85
+    address: Ice/Tile02__Snowman00_c.png
+    guid: f656fe1c6290a784998cc8614a1f1d4f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 86
+    address: Ice/Tile02__Snowman01.png
+    guid: b375e0ae724f65e4d902c1bfea2b3e3a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 87
+    address: Ice/Tile02__Snowman02.png
+    guid: 6da55c6738cea1146b04974381b78db6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 88
+    address: Ice/Tile02__Snowman02_c.png
+    guid: aeb9e42e181860848beb1c9080fc0043
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 89
+    address: Ice/Tile02__Snowman03.png
+    guid: ed9966e5f7cc5b04f8d3e445d5c3b330
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 90
+    address: Ice/Tile02__Tree00.png
+    guid: 415e2ba61efc61c4dae900cd9619880c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 91
+    address: Ice/Tile02__Wood00.png
+    guid: a4c45ac7a4d5bf6469f94b911e6b6681
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 92
+    address: Ice/Tile02__Wood01.png
+    guid: 7dcb0876ee838e84091e024cc728c5cd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 93
+    address: Ice/Tile02__Wood02.png
+    guid: 3ac004bf6d61a584595e7f347b4e3c40
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 94
+    address: Factory/Tile03__Block00.png
+    guid: 57cda7f3f6599d144ac0e37520ad4e99
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 95
+    address: Factory/Tile03__Block01.png
+    guid: 405816574baeb0244b254012e7be50b8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 96
+    address: Factory/Tile03__Block02.png
+    guid: fb8f121118094094e9935ac3833ae5a6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 97
+    address: Factory/Tile03__Block03.png
+    guid: 774781bee0396424f97253e578ed9c5b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 98
+    address: Factory/Tile03__BoxBlue.png
+    guid: b81bfc89f2173ea4b9761f52ea6e95ee
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 99
+    address: Factory/Tile03__BoxSky.png
+    guid: 01c9cb9a6dc30d14b84157c79fb91d4b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 100
+    address: Factory/Tile03__Glass00.png
+    guid: 3c0e84515f43c6e42a89035553af5e8c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 101
+    address: Factory/Tile03__Glass00_c.png
+    guid: b9b7ad58de0db5245a724308dcf77e32
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 102
+    address: Factory/Tile03__Glass01.png
+    guid: 0d8f2cc19f7a8c244879ff5f0305f2d0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 103
+    address: Factory/Tile03__Glass01_c.png
+    guid: 288b475d6304baa459f682af51080875
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 104
+    address: Factory/Tile03__PaperBox00.png
+    guid: e889efc4be6510f458483be804b15bbe
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 105
+    address: Factory/Tile03__Safety00.png
+    guid: d0b3407d50803e04983463e70ea3b990
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 106
+    address: Factory/Tile03__SafetySign00.png
+    guid: aa7cf846f4ac48846b829ef196434b67
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 107
+    address: Factory/Tile03__SafetySign00_c.png
+    guid: ba032c77056f00347aed58b8505468cb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 108
+    address: Factory/Tile03__SafetySign01.png
+    guid: 3572fd5333bbbb145a2cced8a0a3c517
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 109
+    address: Factory/Tile03__SafetySign01_c.png
+    guid: e89562351faa1bf418e627b7928127a8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 110
+    address: Factory/Tile03__SafetySign02.png
+    guid: 8470cea4aa13a2f448771e1376895f7d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 111
+    address: Factory/Tile03__SafetySign02_c.png
+    guid: e184a5139b0e4604d8dce32cb30b94cd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 112
+    address: Factory/Tile03__SafetySign03.png
+    guid: 4161891fa28bd1a4ca28e019eb21a6d2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 113
+    address: Factory/Tile03__SafetySign03_c.png
+    guid: fb39c3e3524e0794b99fe8b37eb7b37a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 114
+    address: Factory/Tile03__SafetySign04.png
+    guid: 165e82383c04d054497f50c9fb85da61
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 115
+    address: Factory/Tile03__SafetySign04_c.png
+    guid: e864e560fa6e7884599b518a22efc4ee
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 116
+    address: Factory/Tile03__SafetySign05.png
+    guid: 3625c312d892d2a41a274015118e132d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 117
+    address: Factory/Tile03__SafetySign05_c.png
+    guid: bfb84cafc6a886340a94d3e9b823b989
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 118
+    address: Factory/Tile03__Tile00.png
+    guid: f9c3e9b29eb68b9418c6cc90aef8686d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 119
+    address: Factory/Tile03__Tile01.png
+    guid: 70c6b660fed37ee42bd150fe58ebf395
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 120
+    address: Factory/Tile03__Tile02.png
+    guid: 8c7ac33847b4cea4da5cbeead41bd707
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 121
+    address: Factory/Tile03__Tile03.png
+    guid: 3338ee7056c941a45a248fd10a1e3078
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 122
+    address: Factory/Tile03__Tile04.png
+    guid: ac4655dc75bdbc845b78ba37401984b3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 123
+    address: Factory/Tile03__Tile05.png
+    guid: ed9df4df1f4332c46b28abcaed11e6e4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 124
+    address: Factory/Tile03__Tile06.png
+    guid: 04ddf028150b7b24e981e767a035c554
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 125
+    address: Factory/Tile03__Tile07.png
+    guid: 181348683ed190c4c8f2430e022946e9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 126
+    address: Factory/Tile03__TruckGreen.png
+    guid: cbd7af0515809464abc7721ca4497e4d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 127
+    address: Factory/Tile03__TruckRed.png
+    guid: 35344b15a070c954aa0dad5a4a60716e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 128
+    address: Factory/Tile03__machine.png
+    guid: 0eb13a9f89325404494951af6382bff0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 129
+    address: Patrit/Tile04__Box00.png
+    guid: b3a0e9200d97da046abc8df4a35a8655
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 130
+    address: Patrit/Tile04__Box00break.png
+    guid: 13ccb8ac5a3d90447bd936fa3e33af9f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 131
+    address: Patrit/Tile04__Box01.png
+    guid: 5dbd4620021f9eb4b94f261a176c53b5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 132
+    address: Patrit/Tile04__Box01break.png
+    guid: bb98e86325db8d04aa085762bf80ec4c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 133
+    address: Patrit/Tile04__Box02.png
+    guid: fd9b4fa411c44d8448bcd97328eeb794
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 134
+    address: Patrit/Tile04__Box02break.png
+    guid: 37270cce764b5654fa19e35513837ebb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 135
+    address: Patrit/Tile04__Box03.png
+    guid: 47a81760d6e55794395c5be60be07171
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 136
+    address: Patrit/Tile04__Box03break.png
+    guid: de363494f62b82b499970b33248c0ac9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 137
+    address: Patrit/Tile04__Chest01.png
+    guid: 38a5f22960335144ea5272165d67fea5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 138
+    address: Patrit/Tile04__Chest02.png
+    guid: 5cfd166b215f4134fb61a69e7cd07c4b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 139
+    address: Patrit/Tile04__Chest03.png
+    guid: 92bcc6b0f4fdd3646b319ee73adcada8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 140
+    address: Patrit/Tile04__Chest04.png
+    guid: c5fbb28938e50ec4f872d26d6ad77f92
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 141
+    address: Patrit/Tile04__Lamp01Ani.png
+    guid: e31e5a9f3d2fc2b4782e4e5ba3677501
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 142
+    address: Patrit/Tile04__Lamp02.png
+    guid: 6521a170a4d87684a846b4e0eec19256
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 143
+    address: Patrit/Tile04__MastTileA.png
+    guid: f456c2dac7aa29a4fa52c6abfe242a7e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 144
+    address: Patrit/Tile04__MastTileB.png
+    guid: 9382e4d562171db4790c863a6585577d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 145
+    address: Patrit/Tile04__MetalBox00.png
+    guid: 314560f38c305c1498f7e9240fd49b7a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 146
+    address: Patrit/Tile04__MetalPillar00.png
+    guid: 39bd0af11c5205a46b5c4ea631ed21bf
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 147
+    address: Patrit/Tile04__Rope.png
+    guid: b55e874a3e1089c4399477f94b1465e4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 148
+    address: Patrit/Tile04__Stone.png
+    guid: cce95375c1a34494aaae888cdcb3e125
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 149
+    address: Patrit/Tile04__StoneLodumani.png
+    guid: f9d4c1a07b202ce4cadc4a9724c2cc19
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 150
+    address: Patrit/Tile04__StoneTurtle.png
+    guid: a58a5c85d922098448aa62a9821b62b4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 151
+    address: Patrit/Tile04__Structure01.png
+    guid: b47d131957545c744a4688fa0e47f6b8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 152
+    address: Patrit/Tile04__Structure02.png
+    guid: 1df86027c94cebc46a1c0bf2bfec0d63
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 153
+    address: Patrit/Tile04__TileA00.png
+    guid: 33d10a69a69a4e6468394d47b0d38bb1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 154
+    address: Patrit/Tile04__TileA01.png
+    guid: bdfd3ae2bdfff414c92b1a29ef104a7c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 155
+    address: Patrit/Tile04__TileB00.png
+    guid: 1ca5e3a59e841fd43baff4c0156e9121
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 156
+    address: Patrit/Tile04__TileB01.png
+    guid: 4f86cf6df2b98b94b9e06e0e18d06665
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 157
+    address: Patrit/Tile04__TileC00.png
+    guid: b96ff46386f951545a5b6842247f9ac3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 158
+    address: Patrit/Tile04__TileC01.png
+    guid: 85dcae02508407f4baeaafa640b5c559
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 159
+    address: Patrit/Tile04__TileCross00.png
+    guid: 2f4e2d5d37682774c9483823faaa909a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 160
+    address: Patrit/Tile04__TileCross01.png
+    guid: 2f0c2951fa4644244821af99d2c68bc1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 161
+    address: Patrit/Tile04__TileCross02.png
+    guid: ebaa7ca54aef41b468be52794cd52c0a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 162
+    address: Patrit/Tile04__TileCross03.png
+    guid: 121a2db94882a6941b097c80a5e5170a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 163
+    address: Patrit/Tile04__TileCross04.png
+    guid: 78d39fcdc7e302e4e83ed1d4ba846b21
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 164
+    address: Patrit/Tile04__TileCross05.png
+    guid: 8cb5e34cf38e8aa4fb85157124b63088
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 165
+    address: Patrit/Tile04__TileCross06.png
+    guid: 1a9af00849f374f49a718564a2392ba0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 166
+    address: Patrit/Tile04__TileCross07.png
+    guid: 9aeac39975bf419498526e1889b19c4e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 167
+    address: Patrit/Tile04__TileCross08.png
+    guid: 07f7eeb485a11e4419fc74408990ca98
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 168
+    address: Patrit/Tile04__TileCross09.png
+    guid: 4e7f5a68644311c42a90ba3831d86416
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 169
+    address: Patrit/Tile04__WaterTank_00.png
+    guid: 8a5b260ef601007419fd361e285f1f2e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 170
+    address: Patrit/Tile04__WaterTank_01.png
+    guid: e8c84dbe7a773434482a306d92247230
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 171
+    address: Patrit/Tile04__WaterTank_02.png
+    guid: 8b997a8a27c9bb542b49e8c887667dbb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 172
+    address: Patrit/Tile04__WaterTank_03.png
+    guid: faed4a91f15261e46b95afc0297f3079
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 173
+    address: Forest/Tile05__Apple00.png
+    guid: de44efe1de1b4154d8eb814fe701574e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 174
+    address: Forest/Tile05__Apple01.png
+    guid: 2e6a881e285f36e41a583f3df1bcdfe7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 175
+    address: Forest/Tile05__Block00.png
+    guid: ef1b3cfc94249104bad18e596830c5ff
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 176
+    address: Forest/Tile05__Block01.png
+    guid: 127417270f7ca0146a7a581072001ed4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 177
+    address: Forest/Tile05__Block02.png
+    guid: 913c643ed02792d488f9e929d623eb33
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 178
+    address: Forest/Tile05__Flower00.png
+    guid: dfd8c706076eb164387103f6a375c3b1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 179
+    address: Forest/Tile05__Flower01.png
+    guid: 43125d027fc4a3b4f87106d7d199d7a2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 180
+    address: Forest/Tile05__Mushroom00.png
+    guid: ef4a73223c0ccc24ab286017ad8eba38
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 181
+    address: Forest/Tile05__Mushroom01.png
+    guid: 849f5a7af08c7c5478b20c992119a16f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 182
+    address: Forest/Tile05__Plant00.png
+    guid: 7960292348618e445a1b30e3db5288e0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 183
+    address: Forest/Tile05__Plant01.png
+    guid: e75aaa98dc8c9e84f8b871481ba1a656
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 184
+    address: Forest/Tile05__Plant02.png
+    guid: b171518d62d363041b563fd2fa8b0382
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 185
+    address: Forest/Tile05__Plant03.png
+    guid: 7848f848ed3058f40ad0139997704e05
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 186
+    address: Forest/Tile05__Plant04.png
+    guid: 4df286d9e56f29c4a9abd36ab1ece6a0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 187
+    address: Forest/Tile05__Plant05.png
+    guid: 9a5887d05918b634ebe17fc4f5150991
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 188
+    address: Forest/Tile05__Plant06.png
+    guid: ceee2f8e2cdcdb24482c2b04c1168d6d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 189
+    address: Forest/Tile05__Plant07.png
+    guid: dc71c30eb8682e04e838d42203281a5d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 190
+    address: Forest/Tile05__Plant08.png
+    guid: bb02e7e085d57fe4bbdb63853391f00f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 191
+    address: Forest/Tile05__Plant09.png
+    guid: 4dd1e347323aec34eb56e73335c3c35f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 192
+    address: Forest/Tile05__Road00.png
+    guid: d934cb0add194874c835769940fb4a30
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 193
+    address: Forest/Tile05__Road01.png
+    guid: 14962ccbf2924d044a87d6506e09a5d2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 194
+    address: Forest/Tile05__Road02.png
+    guid: 2425d8d844893e04bb89131ddf873206
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 195
+    address: Forest/Tile05__Road03.png
+    guid: a7a78a401fe94fa44b86c4c3dea6170d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 196
+    address: Forest/Tile05__Road04.png
+    guid: 06147da2e87ef5c4bae5c369250e0475
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 197
+    address: Forest/Tile05__Road05.png
+    guid: 959bd09fea1b9b24da5da065d224bff9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 198
+    address: Forest/Tile05__Road06.png
+    guid: 1fbe4f0527187d9479249e5f837a723f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 199
+    address: Forest/Tile05__Road07.png
+    guid: 1d3001b0def2658448ece1f3ae224655
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 200
+    address: Forest/Tile05__Road08.png
+    guid: 103bd5a7c64993444a012eae606870c8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 201
+    address: Forest/Tile05__Road09.png
+    guid: e639a02564c42394caebadc1e5cd4ebd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 202
+    address: Forest/Tile05__Road10.png
+    guid: a1d90f6a1ac32904c9a293138bf397e5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 203
+    address: Forest/Tile05__Road11.png
+    guid: 003b611bb2b11134691599e23e643a30
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 204
+    address: Forest/Tile05__Road12.png
+    guid: ccd14f3f844369446a01e076504e7c01
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 205
+    address: Forest/Tile05__Rock00.png
+    guid: fd26215fa41bac9439c86cf3d0b27d82
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 206
+    address: Forest/Tile05__Rock01.png
+    guid: ed8eecc0d307baa4181f07f23dd252a8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 207
+    address: Forest/Tile05__Rock02.png
+    guid: 061d066292669f74cb1847ae25d51e62
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 208
+    address: Forest/Tile05__Rock03.png
+    guid: 5e91ce56684d4cb499c0ad1fb52d296d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 209
+    address: Forest/Tile05__Temple A01.png
+    guid: e1539b5aabd5b964d9e62e8ddc530402
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 210
+    address: Forest/Tile05__Temple A02.png
+    guid: 473967dfae2a75a408f47b83e92aa9f9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 211
+    address: Forest/Tile05__Temple01.png
+    guid: 5944a5f342dfc944191ba97b94f1c729
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 212
+    address: Forest/Tile05__TileA00.png
+    guid: d63f615e4ae3f1240b5cbb4b6518aa12
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 213
+    address: Forest/Tile05__TileA01.png
+    guid: 154f9384f83d4f64fb9b9e9b950d1328
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 214
+    address: Forest/Tile05__TileA02.png
+    guid: 83b3cb52115bd294bbc5ae06a1883895
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 215
+    address: Forest/Tile05__TileA03.png
+    guid: 990e5c2b91a9f6141881f5dbd2c6ea39
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 216
+    address: Forest/Tile05__TileB00.png
+    guid: 64878cdc071c5a34cb71cac11a006e5d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 217
+    address: Forest/Tile05__TileB01.png
+    guid: 69d02d271b39f8440ae204e55da806a5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 218
+    address: Forest/Tile05__TileB02.png
+    guid: f9f475d7e7e6713459d347470e88cf29
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 219
+    address: Forest/Tile05__TileB03.png
+    guid: 01bfee9a4106a164f9bf8afb72098919
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 220
+    address: Forest/Tile05__TileFlower00.png
+    guid: 8948916cd2c2a564da5621dbb5597ad4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 221
+    address: Forest/Tile05__TileFlower01.png
+    guid: 47172184ca0c3e548b83e0b2cf39d847
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 222
+    address: Forest/Tile05__Tree00.png
+    guid: e1f43c49a25924340bcf305f225cd5a9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 223
+    address: Forest/Tile05__Tree01.png
+    guid: 41dd351b823c3a744beff8d5c0f78859
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 224
+    address: Forest/Tile05__Tree02.png
+    guid: 69a3345bc245e2f499ec64f474843162
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 225
+    address: Forest/Tile05__Tree03.png
+    guid: 3bd9a2664c29f2c459957bc2eeedb276
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 226
+    address: Forest/Tile05__Tree04.png
+    guid: c0021b8ed38c66b40b39474ef35b37ed
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 227
+    address: Forest/Tile05__Well00.png
+    guid: fb83185c61715b14ea59c7e7b4b5e29a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 228
+    address: Sea/Tile07__Clam00.png
+    guid: b7807a56b7ad90048a8566dfbdcd3678
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 229
+    address: Sea/Tile07__Clam00Break.png
+    guid: ed306fd350f0a794ca0244a9c30b3bba
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 230
+    address: Sea/Tile07__Clam01.png
+    guid: 691def4443bcdf440be1a5f7891c701d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 231
+    address: Sea/Tile07__Clam01Break.png
+    guid: b18be48f128135541add6e3a5275ceb2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 232
+    address: Sea/Tile07__GreenBox00.png
+    guid: 63281a285716a864c94a6cafcfbde354
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 233
+    address: Sea/Tile07__GreenBox00break.png
+    guid: 684b7392dc5223a4e8d80b9463a63988
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 234
+    address: Sea/Tile07__GreenBox01.png
+    guid: a329cf14705989443aa55451d3d69a70
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 235
+    address: Sea/Tile07__GreenBox02.png
+    guid: 8b1a5fd69080bb942971fa0b6a776c89
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 236
+    address: Sea/Tile07__GreenBox02break.png
+    guid: 02fd856ae2c4db04c8bbb934c1db0ee5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 237
+    address: Sea/Tile07__GreenBox03.png
+    guid: e5cea005a4d9f484689a724a51c526b6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 238
+    address: Sea/Tile07__GreenBox03break.png
+    guid: 5212595519482834f8700902b4122e67
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 239
+    address: Sea/Tile07__GreenBox04.png
+    guid: 2cbfc03b178cb454584841d2d122e0fd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 240
+    address: Sea/Tile07__GreenBox04break.png
+    guid: 4c9c22e3544fe91459059051fe771d2c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 241
+    address: Sea/Tile07__GreenBox05.png
+    guid: 06ab101ce32aa61449213d0aaca7ffae
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 242
+    address: Sea/Tile07__GreenBox05break.png
+    guid: 39ee027361db09c479029eb435b94dee
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 243
+    address: Sea/Tile07__GreenBox06.png
+    guid: 6ee549c1ec6d13340b9e18c748824809
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 244
+    address: Sea/Tile07__GreenBox06break.png
+    guid: 0640fcfbcc2789345bd01d7e65019b93
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 245
+    address: Sea/Tile07__GreenBox07.png
+    guid: 61accdc25ed38b2438277deb0169d324
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 246
+    address: Sea/Tile07__GreenBox07break.png
+    guid: 673af533fefea744799ba247e981b0ea
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 247
+    address: Sea/Tile07__Island00.png
+    guid: ea007a82dca4d6d4084ca85152fd3ae5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 248
+    address: Sea/Tile07__Island01.png
+    guid: acb340b47f30008428e19f524ef7a20a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 249
+    address: Sea/Tile07__Island02.png
+    guid: ee855afc422eb234ab397115c0434ca8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 250
+    address: Sea/Tile07__Island03.png
+    guid: 642f31a553ad2354eac0a683dc3131c8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 251
+    address: Sea/Tile07__IslandA00.png
+    guid: 6ef6334f1a6b9fb48b48030dd847fc19
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 252
+    address: Sea/Tile07__IslandA01.png
+    guid: 1bc226dd1893a5e489c2b830be49dd00
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 253
+    address: Sea/Tile07__IslandA02.png
+    guid: 8048fa2e2ef6d6d46a6483b2ec3f833d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 254
+    address: Sea/Tile07__IslandA03.png
+    guid: 7cbdce79c95096c4182a42ce62b58c24
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 255
+    address: Sea/Tile07__IslandA04.png
+    guid: c963c2ac3ca62b041a33eb85d0644faf
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 256
+    address: Sea/Tile07__IslandA05.png
+    guid: bf0bc00c27b5d5646af85266be1477cc
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 257
+    address: Sea/Tile07__IslandA06.png
+    guid: 5705579e987d6fa4ab4c6e16296fe6cb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 258
+    address: Sea/Tile07__IslandA07.png
+    guid: 7e40dc168fb7e9a4b9518ef48c4965c4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 259
+    address: Sea/Tile07__IslandA08.png
+    guid: bdc6d11d95ff1f04b83965a81185280f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 260
+    address: Sea/Tile07__IslandA09.png
+    guid: 3307fc2c6d455fc4f970e66b9b65ac20
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 261
+    address: Sea/Tile07__IslandA10.png
+    guid: b1b288b8b3f688545a6a198f14fe4b55
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 262
+    address: Sea/Tile07__IslandA11.png
+    guid: 681dc64ac353faf4ea54820f0b488c81
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 263
+    address: Sea/Tile07__IslandA12.png
+    guid: 4661e9902b1b3154c86ab775237979c9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 264
+    address: Sea/Tile07__IslandA13.png
+    guid: e9ef572c0f9d8874a9d6fdcab60dfaed
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 265
+    address: Sea/Tile07__IslandA14.png
+    guid: 2c7370331844aca42b51463a563a1f36
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 266
+    address: Sea/Tile07__IslandA15.png
+    guid: f930467a4c36d434e94f84c17d356296
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 267
+    address: Sea/Tile07__LightTower.png
+    guid: 2f6d4eefaa860cb4a97a9a239603592e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 268
+    address: Sea/Tile07__Rock00.png
+    guid: 9e3a321558f33c64ab5233c53e575617
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 269
+    address: Sea/Tile07__Rock01.png
+    guid: aac10f3300ea3ea47ae885aee8677152
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 270
+    address: Sea/Tile07__Rock03.png
+    guid: bbae74ef4af6f624d8cb0b58beb0c1bb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 271
+    address: Sea/Tile07__Rock04.png
+    guid: 88aeced1a5ef75d4ab5526fafeb34df0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 272
+    address: Sea/Tile07__Rock05.png
+    guid: ad22c6b205541b149a56cd84c00d39a8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 273
+    address: Sea/Tile07__Rock06.png
+    guid: 5844ddc4bed90ed4aa1f21f3c83f8ee9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 274
+    address: Sea/Tile07__Rock07.png
+    guid: 1291d5f2a3260ec4ba73b4deb9861e23
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 275
+    address: Sea/Tile07__Rock08.png
+    guid: 100b65972126a1343a154cf2216d8d5c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 276
+    address: Sea/Tile07__Rock09.png
+    guid: 810a9e2f6393ddb4db78290752abc71e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 277
+    address: Sea/Tile07__RockA00.png
+    guid: b14e1bda6952f53438876bc2229acc62
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 278
+    address: Sea/Tile07__RockA01.png
+    guid: 76eabd7e05e4e8d4185ccb8199750af4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 279
+    address: Sea/Tile07__RockA02.png
+    guid: 02b983961125d9a4bb71d4489d46a34a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 280
+    address: Sea/Tile07__ShipBlue.png
+    guid: 4123e25666b96c24483276db1f83347d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 281
+    address: Sea/Tile07__ShipOrange.png
+    guid: 0ca24b56368936141a0c0085c8ed9bf6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 282
+    address: Sea/Tile07__ShipRed.png
+    guid: 794e65817bb47bb48a4fcc93e667f658
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 283
+    address: Sea/Tile07__Tile00.png
+    guid: c6764cdef76403e4d9824359397d6f8d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 284
+    address: Sea/Tile07__Tile01.png
+    guid: 227e8d20e49047444a6fea3d0b0de2e0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 285
+    address: Sea/Tile07__TileA00.png
+    guid: 2141b12fea528224092b1724d1c35d68
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 286
+    address: Sea/Tile07__TileA01.png
+    guid: 3524eb73d4c2d7043877d9ed5e089d0f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 287
+    address: Sea/Tile07__Tree.png
+    guid: c656e5c1685fb3447912fbcc351481dd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 288
+    address: Sea/Tile07__WaterBox00.png
+    guid: a7e7583ddea57814ea0e0649ebe62d3d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 289
+    address: Sea/Tile07__WaterBox01.png
+    guid: 5e41013b60e8d7048a3207effe068d73
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 290
+    address: Sea/Tile07__WoodBox00.png
+    guid: 744a6d1ccd3a23b4693aa401f902a34b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 291
+    address: Sea/Tile07__WoodBox00break.png
+    guid: 54f6699c3c37ce34e878235a75e36f60
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 292
+    address: Sea/Tile07__WoodBox01.png
+    guid: 412f5fde89c6e9a439134988cedc86de
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 293
+    address: Sea/Tile07__WoodBox01break.png
+    guid: 1f7089d60619c564ebac598c8cd5da4c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 294
+    address: Sea/Tile07__WoodRoad00.png
+    guid: 31d1c75ecca0f9c43b97fa77b12b8acc
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 295
+    address: Sea/Tile07__WoodRoad01.png
+    guid: 79267cb35e10d0742a6302640db95e69
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 296
+    address: Sea/Tile07__WoodRoad02.png
+    guid: b1ac9f645579a3c4386ce20d8b362e9c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 297
+    address: Sea/Tile07__WoodRoad03.png
+    guid: 130d7e5cc63789247ae57602b68e1819
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 298
+    address: Sea/Tile07__WoodRoad04.png
+    guid: 0edce2075f08ea34e90c578ce670ee9c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 299
+    address: Sea/Tile07__WoodRoad05.png
+    guid: 1fec36f5f4fb90848b4e721fe7e777f0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 300
+    address: Sea/Tile07__WoodRoad06.png
+    guid: 3d6f9bc9091a8b84ea3a018d58a1bb7a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 301
+    address: Sea/Tile07__WoodRoad07.png
+    guid: 6653fb3ef247f8b49a993ac31054f00e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 302
+    address: Sea/Tile07__waterBoxBreak00.png
+    guid: 84ed40debf4c2814ebb9fcb1236fb6fa
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 303
+    address: Sea/Tile07__waterBoxBreak01.png
+    guid: c98808dd9aaf5aa4f8bbe1bed596418e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 304
+    address: Mine/Tile08__Box00.png
+    guid: 7c0bda38b1254f949a49099ee2279830
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 305
+    address: Mine/Tile08__Box01.png
+    guid: 93a597c035afa834e9812d3c356fd51a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 306
+    address: Mine/Tile08__Box02.png
+    guid: 1942a204eb5f91d4394bd3fd9e08e861
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 307
+    address: Mine/Tile08__BoxJewel00.png
+    guid: 36250db1bef186f46b4137ee76256c9b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 308
+    address: Mine/Tile08__BoxJewel01.png
+    guid: a449477e178ccfd4cab7cecd4c935986
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 309
+    address: Mine/Tile08__Cliff 00.png
+    guid: 55c9024615c87f74a92379df6fee5c9c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 310
+    address: Mine/Tile08__Cliff 01.png
+    guid: 2b5b65adf0208744d970156ac9fab3cb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 311
+    address: Mine/Tile08__FireWood.png
+    guid: eb5be854a85ed864b97e97d6ea62539e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 312
+    address: Mine/Tile08__HardBox00.png
+    guid: 4c456477264ed62449b36e9e485334d6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 313
+    address: Mine/Tile08__HardBox01.png
+    guid: 8c25154f4b733b54a8dcff838562bf04
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 314
+    address: Mine/Tile08__Jewel00.png
+    guid: dfe5b731a062c1b46bfc442e527ea6d3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 315
+    address: Mine/Tile08__LeftFire00.png
+    guid: 9048fca972394e7428198c51354554e6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 316
+    address: Mine/Tile08__LeftFire01.png
+    guid: c348d72d94eade941b72dac4dce1c067
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 317
+    address: Mine/Tile08__LeftRock00.png
+    guid: 4e5665acd40283c44994c8eb681ec2a5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 318
+    address: Mine/Tile08__LeftRock01.png
+    guid: c0139fc85e4c7b34b9e1dd32353b7b20
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 319
+    address: Mine/Tile08__LeftRock02.png
+    guid: 7750837ded791444cb7ef99c8faa51bb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 320
+    address: Mine/Tile08__LeftRock03.png
+    guid: 81d7636b7dc08b14d87073946d9bc14b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 321
+    address: Mine/Tile08__Mineral00.png
+    guid: 9acfa2bff5fbb0945ab2f08276bacb3e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 322
+    address: Mine/Tile08__Mineral01.png
+    guid: 8f7c42b88e796d1418465b5653c42923
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 323
+    address: Mine/Tile08__Mineral02.png
+    guid: 29eb2013923d18d428985d8e860e0261
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 324
+    address: Mine/Tile08__Mineral03.png
+    guid: bbc6d7bd623b18a448a103837e3b3751
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 325
+    address: Mine/Tile08__Rail00.png
+    guid: a4e435655ab53f84192468de822fab2a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 326
+    address: Mine/Tile08__Rail01.png
+    guid: 7e89536f54ed59049aaa6ab7acb9f813
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 327
+    address: Mine/Tile08__Rail02.png
+    guid: 3c28b23659b3d344385745a2085e435e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 328
+    address: Mine/Tile08__Rail03.png
+    guid: bc24452141c464e47b1877d708a56efc
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 329
+    address: Mine/Tile08__Rail04.png
+    guid: f1e0b299007b43641b301a71ccdd4112
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 330
+    address: Mine/Tile08__Rail05.png
+    guid: 2b4b5bbf850b1194789b732e71a50a8f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 331
+    address: Mine/Tile08__Rail06.png
+    guid: 255374bd7caf26943967cadee242c3f8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 332
+    address: Mine/Tile08__RightFire00.png
+    guid: f8040c31d66342648955eb2c704f2c16
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 333
+    address: Mine/Tile08__RightFire01.png
+    guid: a9afd172d46d8c6468fa10835ccbb1d9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 334
+    address: Mine/Tile08__RightRock00.png
+    guid: 118e1cc9ecdaa874bbcbd4a351c3f437
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 335
+    address: Mine/Tile08__RightRock01.png
+    guid: fde7d89ba84d64246a9a25e0e87e8037
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 336
+    address: Mine/Tile08__RightRock02.png
+    guid: 49ee787a86aced749877f7008ba699b4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 337
+    address: Mine/Tile08__RightRock03.png
+    guid: 8f21b417d24e744448aeb61deaea380c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 338
+    address: Mine/Tile08__Rock00.png
+    guid: c2ea486801f4df0458c82e5723c6bde3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 339
+    address: Mine/Tile08__Rock01.png
+    guid: ae3c9364362631f419e5a6bb119bac92
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 340
+    address: Mine/Tile08__Rock02.png
+    guid: 93c3e5ce1677cf9489c611cf3eb45e23
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 341
+    address: Mine/Tile08__RockJewel00.png
+    guid: 92441c37ba42cc448b3fdb29c6e051fa
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 342
+    address: Mine/Tile08__RockJewel01.png
+    guid: e36b99d9d92364646b50b6ea444809f2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 343
+    address: Mine/Tile08__Sign00.png
+    guid: c994a5389c9bc3c4db395fad555551cc
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 344
+    address: Mine/Tile08__Sign01.png
+    guid: 08f68dca51bf7da4d991e15f78fec872
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 345
+    address: Mine/Tile08__Tile00.png
+    guid: ca7b4202730c0bd46919f81dab1fa3ce
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 346
+    address: Mine/Tile08__Tile01.png
+    guid: de4f54498d358614c9eec70b8ff4bc16
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 347
+    address: Mine/Tile08__Tile02.png
+    guid: 60a58b5cf2cae8a48bbf98b696f40585
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 348
+    address: Mine/Tile08__Tile03.png
+    guid: 034fdf3307f6407429e03861e22c32bb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 349
+    address: Mine/Tile08__TileCliffSet00.png
+    guid: 9e4e2b620cc4d4a44890a7d50565f7a9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 350
+    address: Mine/Tile08__TileCliffSet01.png
+    guid: 1876590a2ea89f947807840ab329581d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 351
+    address: Mine/Tile08__TileCliffSet02.png
+    guid: 9502308aa19952f4a90679e97ff93818
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 352
+    address: Mine/Tile08__TileCliffSet03.png
+    guid: d254b76c64d5cf74f9ebcbfb587f691f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 353
+    address: Mine/Tile08__TileCliffSet04.png
+    guid: ad62dc808588eb34683f2edf69884876
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 354
+    address: Mine/Tile08__TileCliffSet05.png
+    guid: b06c84adfef96334aa86cfe799aa765d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 355
+    address: Mine/Tile08__TileCliffSet06.png
+    guid: 07de2d4d50dcb8c4386d182d890d1c39
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 356
+    address: Mine/Tile08__TileCliffSet07.png
+    guid: c3ce99d88acf11f43b7b5576cc12f3a1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 357
+    address: Mine/Tile08__TileCliffSet08.png
+    guid: 6f0341102b687b84dab7f79a15a1ca30
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 358
+    address: Mine/Tile08__TopCave00.png
+    guid: 7fd6bd21a38e74649a45b581ab766ef6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 359
+    address: Mine/Tile08__WoodPole00.png
+    guid: 031f4945f4a1c884a87142410f43c9f1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 360
+    address: Tomb/Tile09__Bag00.png
+    guid: 03d82202ade73a841aa83776e8d6b53e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 361
+    address: Tomb/Tile09__Bag01.png
+    guid: 8bad664b4956f484db20a77a35e4141c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 362
+    address: Tomb/Tile09__Bag02.png
+    guid: a9fa648f3ac1d2c4388a7b559b4b6451
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 363
+    address: Tomb/Tile09__Bag03.png
+    guid: b859ba2d9116c0140a0b56a5e4f77bb9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 364
+    address: Tomb/Tile09__Bucket00.png
+    guid: d02f912e401eb424e838f31d57dfc498
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 365
+    address: Tomb/Tile09__Bucket01.png
+    guid: 0686f1e11eb6025458996438de0eb912
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 366
+    address: Tomb/Tile09__Coffin00.png
+    guid: dd267d7b4664e894e86b2c552859d486
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 367
+    address: Tomb/Tile09__GraveStone00.png
+    guid: 4e869a8b95fb60147870335e17cfb540
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 368
+    address: Tomb/Tile09__GraveStone01.png
+    guid: ba414d6f098d0a64c8f609958be97b1f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 369
+    address: Tomb/Tile09__GraveStone02.png
+    guid: 5bda2620cc52a62469dfbd22445cc58d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 370
+    address: Tomb/Tile09__GraveStone03.png
+    guid: f206d1af81c1a534ea446d4b32e92c00
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 371
+    address: Tomb/Tile09__MarblePillar00.png
+    guid: 245a765f8e8a9ee4383e485607afb996
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 372
+    address: Tomb/Tile09__MarblePillar01.png
+    guid: 6289ae65e11ca2d47926488b06e14ca3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 373
+    address: Tomb/Tile09__MarblePillar02.png
+    guid: b5fbb2b194c6c7641a08885eaca49f8d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 374
+    address: Tomb/Tile09__Moss00.png
+    guid: 291091bdc11d4a344bb4cb19b0682bc9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 375
+    address: Tomb/Tile09__Moss01.png
+    guid: 37af7a1f52a2cce4395ed950fa450489
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 376
+    address: Tomb/Tile09__Sewage00.png
+    guid: 8f57a0711db9846439f9850e9d8b4676
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 377
+    address: Tomb/Tile09__Sewage01.png
+    guid: 3c257227255961540b3f4c1627fde35b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 378
+    address: Tomb/Tile09__Sewage02.png
+    guid: fe027549c5416dd45923da0b1df9e4d7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 379
+    address: Tomb/Tile09__Sewage03.png
+    guid: 845ea4e205ee9d94b86db09baf94279a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 380
+    address: Tomb/Tile09__Sewage04.png
+    guid: 0f23c6762d7b07440b6a3a3d8761478d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 381
+    address: Tomb/Tile09__Sewage05.png
+    guid: 70e8552b8f6fbc047a52dc7872ee616d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 382
+    address: Tomb/Tile09__Sewage06.png
+    guid: f075578b429d24443b065864239757ae
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 383
+    address: Tomb/Tile09__Skull00.png
+    guid: a64267b27052db74794d55c57d047703
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 384
+    address: Tomb/Tile09__Skull01.png
+    guid: 8c8df82368fd3c34f880ab987c0898a2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 385
+    address: Tomb/Tile09__Skull02.png
+    guid: c4271850164077847bcff850093f33b8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 386
+    address: Tomb/Tile09__Skull03.png
+    guid: 629e53e22f6da414181bf7415741ef25
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 387
+    address: Tomb/Tile09__Stone00.png
+    guid: 75b0e3fc8a4d59b4b92a62deb1f77821
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 388
+    address: Tomb/Tile09__Stone01.png
+    guid: 6a28fd41c0a556e41955a88d9ed8e306
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 389
+    address: Tomb/Tile09__Stone02.png
+    guid: 7ad6def31e6931c469bcc4d87ea3141b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 390
+    address: Tomb/Tile09__Stone03.png
+    guid: 52d3454d63c2b524e98031a642861d9d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 391
+    address: Tomb/Tile09__Stone04.png
+    guid: 781c9b89f4dcb4f4f896c9d324c18afa
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 392
+    address: Tomb/Tile09__Stone05.png
+    guid: c8b2efb3e8264ad449f0624a44d90eb5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 393
+    address: Tomb/Tile09__Stone06.png
+    guid: df18b7e9bfdc1af418bf9a89f24c95a1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 394
+    address: Tomb/Tile09__Stone07.png
+    guid: 89a897518bfe1c84f89b7080845a6675
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 395
+    address: Tomb/Tile09__Stone08.png
+    guid: 4817a92ce2c3b034f98f2ab2a38998e4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 396
+    address: Tomb/Tile09__Stone09.png
+    guid: 03848e16b514e974ca379abf8bab053e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 397
+    address: Tomb/Tile09__StonePillar00.png
+    guid: b58cd82c0a10b5a43921cc7f84ba3edc
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 398
+    address: Tomb/Tile09__StonePillar01.png
+    guid: 7b0e7f5f81587c547b50e26239585f78
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 399
+    address: Tomb/Tile09__StonePillar02.png
+    guid: 2c32e82b03c8e8c4f992ecd24d7db7a6
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 400
+    address: Tomb/Tile09__StonePillar03.png
+    guid: 9889cb4f23f494e4c93730353cbcf055
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 401
+    address: Tomb/Tile09__StoneStep00.png
+    guid: 3cd19e6ba1b92c344832994bb95e6731
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 402
+    address: Tomb/Tile09__StoneStep01.png
+    guid: cabd811493c04df42ae7fe8b5637398c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 403
+    address: Tomb/Tile09__Waterway-H00.png
+    guid: ee4c77b732b2f2d41b497baa1866ad74
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 404
+    address: Tomb/Tile09__Waterway-H01.png
+    guid: 63f063a5005d434428fd4ea72e5ec392
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 405
+    address: Tomb/Tile09__Waterway-H02.png
+    guid: a8b92015ba15d1b4ba6d4474b954be30
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 406
+    address: Tomb/Tile09__Waterway-H03.png
+    guid: 6f65b9cd4a071734696991b2b7b95aa5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 407
+    address: Tomb/Tile09__Waterway-H04.png
+    guid: 869942268fe1f3c4582dc703865a5d29
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 408
+    address: Tomb/Tile09__Waterway-H05.png
+    guid: 51e6504968deadf48914c226ddc27636
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 409
+    address: Tomb/Tile09__Waterway-H06.png
+    guid: 1039e4ef0163d5b41b38183e962574b4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 410
+    address: Tomb/Tile09__Waterway-H07.png
+    guid: fddb0e3fd7e90f144bf4fe0a7895ef2a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 411
+    address: Tomb/Tile09__Waterway-H08.png
+    guid: b96cd434d0b6988428215a9a43051c08
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 412
+    address: Tomb/Tile09__Waterway-H09.png
+    guid: 9a4df2318580f624a84ea184a64ace8c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 413
+    address: Tomb/Tile09__Waterway-H10.png
+    guid: ee35bb5146504dd44b9debb3385ff1b9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 414
+    address: Tomb/Tile09__Waterway-W00.png
+    guid: fb8b7ad9a67d4a140b927d960c8e12b2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 415
+    address: Tomb/Tile09__Waterway-W01.png
+    guid: c4deee58daa576d4782297c179716832
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 416
+    address: Tomb/Tile09__Waterway-W02.png
+    guid: 9d6e2409a3913e641aeec89b41949587
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 417
+    address: Tomb/Tile09__Waterway-W03.png
+    guid: 8373f929bd115b649b613b4170ee0dbd
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 418
+    address: Tomb/Tile09__Waterway-W04.png
+    guid: 34d7d633123a08347beaee04357c169b
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 419
+    address: Tomb/Tile09__Waterway-W05.png
+    guid: 86fadde78419db545a7fa47055304bf8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 420
+    address: Tomb/Tile09__Waterway-W06.png
+    guid: e4be49a0ba366d746aa7d6a3da31f097
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 421
+    address: Tomb/Tile09__Waterway-W07.png
+    guid: 04df2625fe5d66f428b9222db0f6b04c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 422
+    address: Tomb/Tile09__Waterway-W08.png
+    guid: 1a9bc3f7cc3ed2f46bc57a00670a84ab
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 423
+    address: Tomb/Tile09__Waterway-W09.png
+    guid: 3a2be7c49fa12a34b90401215ff58b88
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 424
+    address: Tomb/Tile09__Waterway-W10.png
+    guid: 2a53c433b81cf4640bb2c57548869d9a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 425
+    address: Tomb/Tile09__Waterway-bridge00.png
+    guid: d2b41661802d86048be2d845c9179005
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 426
+    address: Tomb/Tile09__Waterway-bridge01.png
+    guid: fa8660c9f63aa3c4bb56d2d5bbea7651
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 427
+    address: Tomb/Tile09__Waterway00.png
+    guid: 57b0ba22ba2e5df4a90e98830847fa5f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 428
+    address: Tomb/Tile09__Waterway01.png
+    guid: 44b6d51bb5fe5114dbe1f81a81ef970c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 429
+    address: Tomb/Tile09__Waterway02.png
+    guid: cdee8cad118026544868df5a5fd3bae2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 430
+    address: Tomb/Tile09__Waterway03.png
+    guid: 165f51589a8921246bb3ae439f418638
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 431
+    address: Tomb/Tile09__Waterway04.png
+    guid: 735da1bc43b5b48449ed2d55a8f6ee72
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 432
+    address: Tomb/Tile09__Waterway05.png
+    guid: b1a2379c445542e4c9cab20a3d0a56ec
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 433
+    address: Tomb/Tile09__Waterway06.png
+    guid: ed17c1d220b65a14f87dc76e4079b10d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 434
+    address: Tomb/Tile09__Waterway07.png
+    guid: 091a2aad259291a45acade8b6176da9e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 435
+    address: Tomb/Tile09__WoodBox00.png
+    guid: 45b1f3d3124d3e24682e483eff6fcfa0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 436
+    address: Tomb/Tile09__WoodBox01.png
+    guid: fcdbdd5306597a74694a15263dd650ae
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 437
+    address: Tomb/Tile09__WoodBox02.png
+    guid: a6f7805249cbe474db3a347a521d2978
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 438
+    address: Tomb/Tile09__WoodBox03.png
+    guid: 64283a6bb4f013847a4820dc802227d8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 439
+    address: Tomb/Tile09__WoodBox04.png
+    guid: a3c8b1e82bb81c3489e19dc0452eb517
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 440
+    address: Tomb/Tile09__WoodBox05.png
+    guid: d3c227652b2ea654e860ddd9458c25f5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 441
+    address: Camp/Tile16__ArmyBlock01.png
+    guid: 2aaf7a12252bfd0408ed76d58406eff2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 442
+    address: Camp/Tile16__ArmyBlock02.png
+    guid: c2ab50ed26c5bc74ca9a1ca5cda8f212
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 443
+    address: Camp/Tile16__ArmyRock01.png
+    guid: ee3313c1b807c52489fa5f800541d74c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 444
+    address: Camp/Tile16__ArmyRock02.png
+    guid: 97756e0445155114ea0942e41d6f12f3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 445
+    address: Camp/Tile16__ArmyTent01.png
+    guid: 415f6b6f4e42aeb4db87ac01ab28b1eb
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 446
+    address: Camp/Tile16__ArmyTent02.png
+    guid: 0d5153a68e4ec8e4d931bdaa11a954df
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 447
+    address: Camp/Tile16__ArmyTile01.png
+    guid: dc0beba74fc5fef40b0f5c53e852f3f8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 448
+    address: Camp/Tile16__ArmyTile02.png
+    guid: 6e99c5d7a8a52734fa4fc872687f32f2
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 449
+    address: Camp/Tile16__ArmyTile03.png
+    guid: ab279d05a2763e34fb5dabf5d0786963
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 450
+    address: Camp/Tile16__ArmyTile04.png
+    guid: 24c2da2cb168e134889e9f076b828de0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 451
+    address: Camp/Tile16__ArmyTile05.png
+    guid: 853548790691f9a40877c2eceb853f43
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 452
+    address: Camp/Tile16__ArmyTile06.png
+    guid: 4555a100014108044b147d97c0b54a0f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 453
+    address: Camp/Tile16__ArmyTile07.png
+    guid: 8dd9bde2de4eb3e49aab8597130cbf9a
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 454
+    address: Camp/Tile16__ArmyTile08.png
+    guid: b93e262cb9c18fa4082aeba9d69453ee
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 455
+    address: Camp/Tile16__ArmyTile09.png
+    guid: a8a774811f3f4e043899e17213d3b28d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 456
+    address: Camp/Tile16__ArmyTile10.png
+    guid: f3b90d879f45de640aaded1a310b3709
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 457
+    address: Camp/Tile16__ArmyTile11.png
+    guid: 2726325100ffb5140bcb7c2555df0b76
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 458
+    address: Camp/Tile16__ArmyTile12.png
+    guid: b38681fd521ee094e97cda3dba8df6e0
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 459
+    address: Camp/Tile16__ArmyTile13.png
+    guid: fc69fdc66a3cbd747b2263a49acdd4c3
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 460
+    address: Camp/Tile16__ArmyTile14.png
+    guid: 5bdacfa160d2ade4680342eb81776b61
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 461
+    address: Camp/Tile16__ArmyTile15.png
+    guid: 6b357e7144dc5004fbd31b1111351184
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 462
+    address: Camp/Tile16__ArmyTile16.png
+    guid: 89de6db13ccd9f54ea4f2cb986022001
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 463
+    address: Camp/Tile16__Armybox01.png
+    guid: 976c503a558bf4f4fbc7cd65fe7843c1
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 464
+    address: Camp/Tile16__Armybox02.png
+    guid: 4f693796e1d56134f86b8e84cb116e99
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 465
+    address: Camp/Tile16__Armytire.png
+    guid: 378113140cd46f24abb817331103eb89
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 466
+    address: Camp/Tile16__Herb01.png
+    guid: cfff3585ec854e147bd6be606217e3d8
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 467
+    address: Camp/Tile16__Herb02.png
+    guid: d48a0ec43cfed1c4aa8ecdecf6bef245
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 468
+    address: Camp/Tile16__Missilebase01.png
+    guid: 51845d2d52c69624b9b0495d7c706eb5
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 469
+    address: Camp/Tile16__Missilebase02.png
+    guid: d4cca4d462964f543913e15dd21443de
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 470
+    address: Camp/Tile16__Pin pillar.png
+    guid: 6c3f5d526fba7b34ea5247fc51fda923
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 471
+    address: Camp/Tile16__Pin pillar_down.png
+    guid: a3140ccf30387114a9774ac365a65084
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 472
+    address: Camp/Tile16__Pin pillar_left.png
+    guid: 4316b959e7ab1c84ba43ea32e346028d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 473
+    address: Camp/Tile16__Pin pillar_right.png
+    guid: 83ac7b62d5055354ba16107593877d76
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 474
+    address: Camp/Tile16__Pin pillar_up.png
+    guid: 4f27635c1ad360643a32d04d36f92d4e
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 475
+    address: Camp/Tile16__Pin tile.png
+    guid: 335c3cce98a17c04894db5372ab2008c
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 476
+    address: Camp/Tile16__Point.png
+    guid: 147a2932ccc2dfd46aa1368cce478846
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 477
+    address: Camp/Tile16__Policeline01.png
+    guid: 0a246d797bde2e6488f352074d01cecf
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 478
+    address: Camp/Tile16__Policeline02.png
+    guid: bd5e594606fb1664e97eca002fb84e87
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 479
+    address: Camp/Tile16__Policeline03.png
+    guid: ea2fdf1fe84041848945afdd4006eae9
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 480
+    address: Camp/Tile16__Policeline04.png
+    guid: 6567ec8acba085744add82356f68d54d
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 481
+    address: Camp/Tile16__Policeline_Tree01.png
+    guid: 68600b979a57e1940b6539f1cfc9886f
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 482
+    address: Camp/Tile16__Policeline_Tree02.png
+    guid: 3cf331d61738c594e9847e7cd2116a18
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 483
+    address: Camp/Tile16__movable box01.png
+    guid: e547023cc707f834ba0b3b890b2b0b88
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 484
+    address: Camp/Tile16__movable box02.png
+    guid: dc6dd3b85cc440e40a068c17c4c9d3e4
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 485
+    address: Camp/Tile16__movable box03.png
+    guid: c8ec2e28018fec240b90ad1568037d38
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 486
+    address: Camp/Tile16__movable box04.png
+    guid: e525836cef2b53b48896547e3dce1703
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  - id: 487
+    address: Camp/Tile16__movable box05.png
+    guid: ee2f61f14f27d614bb5a67e2c317edb7
+    removed: 0
+    blockEdited: 0
+    blockCells: []
+  nextId: 488

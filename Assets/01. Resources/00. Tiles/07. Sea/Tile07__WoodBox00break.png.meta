@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 54f6699c3c37ce34e878235a75e36f60
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6399736939217380535
+    second: Tile07__WoodBox00break_0
+  - first:
+      213: 5637520106524526526
+    second: Tile07__WoodBox00break_1
+  - first:
+      213: -7216259392373229137
+    second: Tile07__WoodBox00break_2
+  - first:
+      213: 8148790136235314044
+    second: Tile07__WoodBox00break_3
+  - first:
+      213: -2516863934660548641
+    second: Tile07__WoodBox00break_4
+  - first:
+      213: 2029232611053146580
+    second: Tile07__WoodBox00break_5
+  - first:
+      213: -5505859503814254018
+    second: Tile07__WoodBox00break_6
+  - first:
+      213: -8825073743825834590
+    second: Tile07__WoodBox00break_7
+  - first:
+      213: -8256629298387334344
+    second: Tile07__WoodBox00break_8
+  - first:
+      213: 5653400502627314890
+    second: Tile07__WoodBox00break_9
+  - first:
+      213: 1064060692002714207
+    second: Tile07__WoodBox00break_10
+  - first:
+      213: 7599014807212303227
+    second: Tile07__WoodBox00break_11
+  - first:
+      213: 5265271120794923911
+    second: Tile07__WoodBox00break_12
+  - first:
+      213: -1474995043528972758
+    second: Tile07__WoodBox00break_13
+  - first:
+      213: -1191799700113802811
+    second: Tile07__WoodBox00break_14
+  - first:
+      213: 4350717670628157499
+    second: Tile07__WoodBox00break_15
+  - first:
+      213: 2615546612775007728
+    second: Tile07__WoodBox00break_16
+  - first:
+      213: -7697564001108098348
+    second: Tile07__WoodBox00break_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b46ff5c6de60d850800000000000000
+      internalID: 6399736939217380535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb744830bae7c3e40800000000000000
+      internalID: 5637520106524526526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa97486e052badb90800000000000000
+      internalID: -7216259392373229137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b438b6471561170800000000000000
+      internalID: 8148790136235314044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7e09a169d421dd0800000000000000
+      internalID: -2516863934660548641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 8
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d11674fe48492c10800000000000000
+      internalID: 2029232611053146580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 38
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3261fbd3f14793b0800000000000000
+      internalID: -5505859503814254018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 12
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad62aeef2a078580800000000000000
+      internalID: -8825073743825834590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_8
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b4a8b066f8a6d80800000000000000
+      internalID: -8256629298387334344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 15
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accad1cddc9e47e40800000000000000
+      internalID: 5653400502627314890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 34
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52374ecf8d44ce00800000000000000
+      internalID: 1064060692002714207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_11
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 28
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73a2d2b4bf157960800000000000000
+      internalID: 7599014807212303227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_12
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 10
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783ba111030021940800000000000000
+      internalID: 5265271120794923911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a266ef0a2d3c78be0800000000000000
+      internalID: -1474995043528972758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_14
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 20
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9bc47bc70e57fe0800000000000000
+      internalID: -1191799700113802811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_15
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b386ecb9baad06c30800000000000000
+      internalID: 4350717670628157499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f53eeb59c94c4420800000000000000
+      internalID: 2615546612775007728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile07__WoodBox00break_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 11
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d20e1e0352cc2590800000000000000
+      internalID: -7697564001108098348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile07__WoodBox00break_0: 6399736939217380535
+      Tile07__WoodBox00break_1: 5637520106524526526
+      Tile07__WoodBox00break_10: 1064060692002714207
+      Tile07__WoodBox00break_11: 7599014807212303227
+      Tile07__WoodBox00break_12: 5265271120794923911
+      Tile07__WoodBox00break_13: -1474995043528972758
+      Tile07__WoodBox00break_14: -1191799700113802811
+      Tile07__WoodBox00break_15: 4350717670628157499
+      Tile07__WoodBox00break_16: 2615546612775007728
+      Tile07__WoodBox00break_17: -7697564001108098348
+      Tile07__WoodBox00break_2: -7216259392373229137
+      Tile07__WoodBox00break_3: 8148790136235314044
+      Tile07__WoodBox00break_4: -2516863934660548641
+      Tile07__WoodBox00break_5: 2029232611053146580
+      Tile07__WoodBox00break_6: -5505859503814254018
+      Tile07__WoodBox00break_7: -8825073743825834590
+      Tile07__WoodBox00break_8: -8256629298387334344
+      Tile07__WoodBox00break_9: 5653400502627314890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
